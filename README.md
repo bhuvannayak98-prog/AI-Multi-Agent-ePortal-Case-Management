@@ -1,3 +1,4 @@
+
 # AI Multi-Agent e-Portal for Case Management and Hearing Prioritization
 
 An AI-assisted e-Portal designed to streamline legal case management through document text extraction, precedent retrieval, case-priority assessment, lawyer matching, and priority-aware hearing scheduling.
@@ -72,6 +73,22 @@ AI-Multi-Agent-ePortal-Case-Management/
 │
 ├── public/
 │
+├── screenshots/
+│   └── screenshots/
+│       ├── Screenshot 2026-12-02 115653.png
+│       ├── Screenshot 2026-12-02 115842.png
+│       ├── Screenshot 2026-12-02 115959.png
+│       ├── Screenshot 2026-12-02 120250.png
+│       ├── Screenshot 2026-12-02 120557.png
+│       ├── Screenshot 2026-12-02 120850.png
+│       ├── Screenshot 2026-12-02 121004.png
+│       ├── Screenshot 2026-12-02 121055.png
+│       ├── Screenshot 2026-12-02 121102.png
+│       ├── Screenshot 2026-12-02 121123.png
+│       ├── Screenshot 2026-12-02 121228.png
+│       ├── Screenshot 2026-12-02 121316.png
+│       └── Screenshot 2026-12-02 121334.png
+│
 ├── src/
 │   ├── assets/
 │   ├── components/
@@ -103,41 +120,45 @@ cd AI-Multi-Agent-ePortal-Case-Management
 
 ### 2. Set Up the Backend
 
-```bash
-python -m venv venv
-```
-
-Activate the virtual environment.
-
-Windows:
+Create a virtual environment:
 
 ```bash
-venv\Scripts\activate
+python -m venv .venv
 ```
 
-Install dependencies:
+Activate it on Windows:
+
+```powershell
+.venv\Scripts\Activate.ps1
+```
+
+Install backend dependencies:
 
 ```bash
 pip install -r backend/requirements.txt
 ```
 
-Configure the required environment variables in `backend/.env` before starting the application.
+Create `backend/.env` using `backend/.env.example` and configure the required environment variables.
 
-### 3. Start the Backend
+### 3. Configure Tesseract OCR
+
+Install Tesseract OCR on your system.
+
+If Tesseract is not available in your system PATH, configure its executable location using the `TESSERACT_CMD` variable in `backend/.env`.
+
+### 4. Start the Backend
 
 From the repository root:
 
 ```bash
-uvicorn backend.main:app --reload
+python -m uvicorn backend.main:app --reload
 ```
 
 Backend API documentation:
 
-```text
 http://127.0.0.1:8000/docs
-```
 
-### 4. Set Up the Frontend
+### 5. Set Up the Frontend
 
 Open another terminal from the repository root:
 
@@ -148,9 +169,7 @@ npm run dev
 
 Open the local frontend address displayed by Vite, usually:
 
-```text
 http://localhost:5173
-```
 
 ## Important Notes
 
@@ -175,41 +194,38 @@ Assistant Professor, School of Computer Science and Engineering
 - Thrupthi M
 - Deepa Poojary
 
----
-
-**Disclaimer:** This project is developed for academic and demonstration purposes. It does not replace professional legal advice, judicial discretion or official court-management systems.
-
-
-
 ## Application Screenshots
 
 <table>
   <tr>
-    <td><img src="screenshots/Screenshot%202026-12-02%20115653.png" width="400"/></td>
-    <td><img src="screenshots/Screenshot%202026-12-02%20115842.png" width="400"/></td>
+    <td><img src="screenshots/screenshots/Screenshot%202026-12-02%20115653.png" width="400" alt="Application Screenshot 1"/></td>
+    <td><img src="screenshots/screenshots/Screenshot%202026-12-02%20115842.png" width="400" alt="Application Screenshot 2"/></td>
   </tr>
   <tr>
-    <td><img src="screenshots/Screenshot%202026-12-02%20115959.png" width="400"/></td>
-    <td><img src="screenshots/Screenshot%202026-12-02%20120250.png" width="400"/></td>
+    <td><img src="screenshots/screenshots/Screenshot%202026-12-02%20115959.png" width="400" alt="Application Screenshot 3"/></td>
+    <td><img src="screenshots/screenshots/Screenshot%202026-12-02%20120250.png" width="400" alt="Application Screenshot 4"/></td>
   </tr>
   <tr>
-    <td><img src="screenshots/Screenshot%202026-12-02%20120557.png" width="400"/></td>
-    <td><img src="screenshots/Screenshot%202026-12-02%20120850.png" width="400"/></td>
+    <td><img src="screenshots/screenshots/Screenshot%202026-12-02%20120557.png" width="400" alt="Application Screenshot 5"/></td>
+    <td><img src="screenshots/screenshots/Screenshot%202026-12-02%20120850.png" width="400" alt="Application Screenshot 6"/></td>
   </tr>
   <tr>
-    <td><img src="screenshots/Screenshot%202026-12-02%20121004.png" width="400"/></td>
-    <td><img src="screenshots/Screenshot%202026-12-02%20121055.png" width="400"/></td>
+    <td><img src="screenshots/screenshots/Screenshot%202026-12-02%20121004.png" width="400" alt="Application Screenshot 7"/></td>
+    <td><img src="screenshots/screenshots/Screenshot%202026-12-02%20121055.png" width="400" alt="Application Screenshot 8"/></td>
   </tr>
   <tr>
-    <td><img src="screenshots/Screenshot%202026-12-02%20121102.png" width="400"/></td>
-    <td><img src="screenshots/Screenshot%202026-12-02%20121123.png" width="400"/></td>
+    <td><img src="screenshots/screenshots/Screenshot%202026-12-02%20121102.png" width="400" alt="Application Screenshot 9"/></td>
+    <td><img src="screenshots/screenshots/Screenshot%202026-12-02%20121123.png" width="400" alt="Application Screenshot 10"/></td>
   </tr>
   <tr>
-    <td><img src="screenshots/Screenshot%202026-12-02%20121228.png" width="400"/></td>
-    <td><img src="screenshots/Screenshot%202026-12-02%20121316.png" width="400"/></td>
+    <td><img src="screenshots/screenshots/Screenshot%202026-12-02%20121228.png" width="400" alt="Application Screenshot 11"/></td>
+    <td><img src="screenshots/screenshots/Screenshot%202026-12-02%20121316.png" width="400" alt="Application Screenshot 12"/></td>
   </tr>
   <tr>
-    <td colspan="2"><img src="screenshots/Screenshot%202026-12-02%20121334.png" width="400"/></td>
+    <td colspan="2"><img src="screenshots/screenshots/Screenshot%202026-12-02%20121334.png" width="400" alt="Application Screenshot 13"/></td>
   </tr>
 </table>
 
+---
+
+**Disclaimer:** This project is developed for academic and demonstration purposes. It does not replace professional legal advice, judicial discretion or official court-management systems.
