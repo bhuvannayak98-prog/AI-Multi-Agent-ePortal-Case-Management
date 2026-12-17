@@ -27,3 +27,17 @@ dist-ssr
 __pycache__/
 *.py[cod]
 
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+
+# Python virtual environments
+venv/
+.venv/
+
+# Local databases
+*.db
+*.sqlite
+*.sqlite3
+
