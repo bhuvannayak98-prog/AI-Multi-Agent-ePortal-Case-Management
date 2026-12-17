@@ -178,3 +178,38 @@ Assistant Professor, School of Computer Science and Engineering
 ---
 
 **Disclaimer:** This project is developed for academic and demonstration purposes. It does not replace professional legal advice, judicial discretion or official court-management systems.
+
+
+
+## Application Screenshots
+
+<table>
+  <tr>
+    <td><img src="screenshots/Screenshot%202026-12-02%20115653.png" width="400"/></td>
+    <td><img src="screenshots/Screenshot%202026-12-02%20115842.png" width="400"/></td>
+  </tr>
+  <tr>
+    <td><img src="screenshots/Screenshot%202026-12-02%20115959.png" width="400"/></td>
+    <td><img src="screenshots/Screenshot%202026-12-02%20120250.png" width="400"/></td>
+  </tr>
+  <tr>
+    <td><img src="screenshots/Screenshot%202026-12-02%20120557.png" width="400"/></td>
+    <td><img src="screenshots/Screenshot%202026-12-02%20120850.png" width="400"/></td>
+  </tr>
+  <tr>
+    <td><img src="screenshots/Screenshot%202026-12-02%20121004.png" width="400"/></td>
+    <td><img src="screenshots/Screenshot%202026-12-02%20121055.png" width="400"/></td>
+  </tr>
+  <tr>
+    <td><img src="screenshots/Screenshot%202026-12-02%20121102.png" width="400"/></td>
+    <td><img src="screenshots/Screenshot%202026-12-02%20121123.png" width="400"/></td>
+  </tr>
+  <tr>
+    <td><img src="screenshots/Screenshot%202026-12-02%20121228.png" width="400"/></td>
+    <td><img src="screenshots/Screenshot%202026-12-02%20121316.png" width="400"/></td>
+  </tr>
+  <tr>
+    <td colspan="2"><img src="screenshots/Screenshot%202026-12-02%20121334.png" width="400"/></td>
+  </tr>
+</table>
+
