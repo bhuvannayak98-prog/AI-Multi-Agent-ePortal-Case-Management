@@ -101,9 +101,12 @@ def is_hearing_expired(case: dict) -> bool:
 # TESSERACT OCR
 # ============================================================
 
-pytesseract.pytesseract.tesseract_cmd = (
-    r"C:\Program Files\Tesseract-OCR\tesseract.exe"
-)
+import os
+import shutil
+
+TESSERACT_CMD = os.getenv("TESSERACT_CMD") or shutil.which("tesseract") or "tesseract"
+
+pytesseract.pytesseract.tesseract_cmd = TESSERACT_CMD
 
 
 # ============================================================
